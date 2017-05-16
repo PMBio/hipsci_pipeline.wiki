@@ -1,37 +1,14 @@
-Input
-
-Here we describe the files needed for  the QTL  mapping:
-
-
-1) Annotation features
-
-
-2) Genotypes:
-* Plink files
-
-3)  Covariate matrix
-
-
-5) Kinship matrix
-
-
-6)  Output folder location
-
-
-
-
-
-
-Output from hipsci QTL pipeline
+# Output from hipsci QTL pipeline
 
 Output a directory with these files:
 
-1. Parameters file
+## 1. Parameters file
 
 
 Chr=1:22 ( X included?)
 
-2. Gene metadata file (one file for all chromosomes)
+
+## 2. Gene metadata file (one file for all chromosomes)
 
 Name: Feature_metadata_<chr>.h5
 
@@ -46,7 +23,8 @@ Name: Feature_metadata_<chr>.h5
 
 
 
-3. SNP metadata file (one file for  EACH  chromosome)
+
+## 3. SNP metadata file (one file for  EACH  chromosome)
 
 
 Name: SNP_metadata_<chr>.h5
@@ -57,7 +35,8 @@ Name: SNP_metadata_<chr>.h5
 | +-- position [|int, (100,), None]
 | +-- snp_cis_ld [list, (33,), None]
 
-4.  Results file
+
+## 4.  Results file
 
 Name: Qtl_results_<chr>(_Perm<PermRound>).h5
 
@@ -69,6 +48,7 @@ Name: Qtl_results_<chr>(_Perm<PermRound>).h5
 | +--pv [float64, (100,), None]
 
 
-5.	Aggregation of chromosome results in one file. Deal with permutations at     the same step.
+
+## 5.	Aggregation of chromosome results in one file. Deal with permutations at     the same step.
 
 
