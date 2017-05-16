@@ -1,4 +1,4 @@
-Input
+## Input
 
 Here we describe the files needed for  the QTL  mapping:
 
