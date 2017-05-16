@@ -1,37 +1,38 @@
 Create a new directory \<feature_name\>_\<\> containing  the following files:
 
-### Parameters file
+#### Parameters file
+
+Text, one file for each chromosome??
 
      parameters
 
 
-### Feature metadata file 
+#### Feature metadata file 
 
-(one file for each chromosome)
+Text, one file for each chromosome
 
 Name: Feature_metadata_\<chr\>.h5
 
-    +--feature_id 
+    feature_id 
+    gene_id 
+    gene_name 
+    strand 
+    chromosome 
+    start 
+    end
 
-    | +-- gene_id 
-    | +-- gene_name 
-    | +-- strand 
-    | +-- chromosome 
-    | +-- start 
-    | +-- end
-
-### SNP metadata file 
-(one file for each chromosome)
+#### SNP metadata file 
+Text, one file for each chromosome
 Name: SNP_metadata_\<chr\>.h5
 
-    +--snp_id 
-    | +-- chromosome 
-    | +-- position
+    snp_id 
+    chromosome 
+    position
 
 
-###  Results file
+####  Results file
 
-(one file for each chromosome)
+HDF5, one file for each chromosome
 
 Name: Qtl_results_<chr>(_Perm\<PermRound\>).h5
 
