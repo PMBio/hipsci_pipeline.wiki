@@ -1,13 +1,33 @@
-### ## Input
+## Input
 
-Here we describe the files needed for  the QTL  mapping:
+Here we describe the files needed for  the QTL  mapping
+
+### Annotation features
+
+text file matrix
+
+Column names:
 
 
-1) Annotation features
+     Feature name
+     Ensembl Gene ID
+     Associated Gene Name
+     Chromosome Name
+     Feature Start
+     Feature End
+
+### Phenotype file
+   
+text file / matrix
+
+    column name = sample name
+    line name = feature name
 
 
 2) Genotypes:
-* Plink files
+*  Plink files
+
+         description of the plink input?
 
 3)  Covariate matrix
 
