@@ -22,7 +22,9 @@ Name: Feature_metadata_\<chr\>.h5
     end
 
 #### SNP metadata file 
+
 Text, one file for each chromosome
+
 Name: SNP_metadata_\<chr\>.h5
 
     snp_id 
