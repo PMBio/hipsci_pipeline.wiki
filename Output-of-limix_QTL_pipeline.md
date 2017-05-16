@@ -1,5 +1,3 @@
-## Output from hipsci QTL pipeline
-
 Create a new directory \<feature_name\>_\<\> containing  the following files:
 
 ### Parameters file
