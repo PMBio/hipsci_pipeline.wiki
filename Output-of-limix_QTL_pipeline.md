@@ -1,4 +1,4 @@
-Create a new directory \<feature_name\>_\<\> containing  the following files:
+Create a new directory \<feature name\>_\<run name\> containing  the following files:
 
 #### Log file
 
