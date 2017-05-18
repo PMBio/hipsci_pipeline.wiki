@@ -1,10 +1,10 @@
 ## Input
 
-Here we describe the files needed for  the QTL  mapping
+Here we describe the files required for  the QTL  mapping
+Each file contains compulsory fields with compulsory field naming and optional fields (specified by [])
 
-### Annotation features
-a path for each file
-text file matrix
+### Annotation features 
+A tab separated text file
 
 Column names:
 
@@ -13,6 +13,7 @@ Column names:
      feature_start
      feature_end
      [ensembl_gene_id]
+     [feature_strand]
      [gene_name]
      [superior_feature_id]
 
