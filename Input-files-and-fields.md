@@ -9,12 +9,13 @@ text file matrix
 Column names:
 
 
-     Feature name
-     Ensembl Gene ID
-     Associated Gene Name
-     Chromosome Name
-     Feature Start
-     Feature End
+     feature_id
+     ensembl_id
+     gene_name
+     chromosome
+     feature_start
+     feature_end
+     superior_feature_id
 
 ### Phenotype file
    
