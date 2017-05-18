@@ -16,8 +16,8 @@ Name: Feature_metadata_\<chr\>.h5
 
      feature_id
      chromosome
-     feature_start
-     feature_end
+     start
+     end
      [ensembl_gene_id]
      [feature_strand]
      [gene_name]
