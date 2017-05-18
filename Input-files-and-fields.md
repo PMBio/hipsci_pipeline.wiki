@@ -10,10 +10,10 @@ Column names:
 
      feature_id
      chromosome
-     feature_start
-     feature_end
+     start
+     end
      [ensembl_gene_id]
-     [feature_strand]
+     [strand]
      [gene_name]
      [superior_feature_id]
 
