@@ -21,8 +21,8 @@ Column names:
 ### Phenotype file
 A tab separated text file   
 
-The first column contains `feature_id`
-The first line contains `sample_id`
+     The first column contains `feature_id`
+     The first line contains `sample_id`
  
 Example to be provided
 
@@ -30,16 +30,22 @@ Example to be provided
 ### Genotypes:
 *  Plink files
  
-####  link file containing `sample_id` from the Genotype file and   `sample_id` from the Phenotype file:
+####  link file 
+Containing `sample_id` from the Genotype file and   `sample_id` from the Phenotype file:
 
 3)  Covariate matrix
 A tab separated text file  
-    sampels rows 
-    covariate columns
+
+     The first column contains `sample_id`
+     The first line contains `covariates`
+
 
 5) Kinship matrix
-    column name = sample_id
-    row name = sample_id
-    line name = sample_id
+
+A tab separated text file  
+
+     The first column contains `sample_id`
+     The first line contains `sample_id`
+
 
 6)  Output folder location
