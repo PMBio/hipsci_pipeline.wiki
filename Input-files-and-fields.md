@@ -8,17 +8,13 @@ text file matrix
 
 Column names:
 
-
      feature_id
      chromosome
      feature_start
      feature_end
-OPTIONAL
-
-
-     ensembl_gene_id
-     gene_name
-     superior_feature_id
+     [ensembl_gene_id]
+     [gene_name]
+     [superior_feature_id]
 
 
 ### Phenotype file
