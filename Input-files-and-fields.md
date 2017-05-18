@@ -3,7 +3,7 @@
 Here we describe the files required for  the QTL  mapping
 Each file contains compulsory fields with compulsory field naming and optional fields (specified by [])
 
-### Annotation features 
+### Feature annotation file 
 A tab separated text file
 
 Column names:
@@ -28,13 +28,13 @@ A tab separated text file
 Example to be provided
 
 
-### Genotypes:
+### Genotype file:
 *  Plink files
  
 ####  link file 
 Containing `sample_id` from the Genotype file and   `sample_id` from the Phenotype file:
 
-### Covariate matrix
+### Covariate matrix file
 
 A tab separated text file
   
@@ -43,7 +43,7 @@ A tab separated text file
      The first line contains `covariates`
 
 
-### Kinship matrix
+### Kinship matrix file
 
 A tab separated text file  
 
