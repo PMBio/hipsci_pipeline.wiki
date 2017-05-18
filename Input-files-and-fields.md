@@ -35,6 +35,7 @@ Example to be provided
 Containing `sample_id` from the Genotype file and   `sample_id` from the Phenotype file:
 
 3)  Covariate matrix
+
 A tab separated text file
   
 
