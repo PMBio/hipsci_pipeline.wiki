@@ -34,7 +34,7 @@ Example to be provided
 ####  link file 
 Containing `sample_id` from the Genotype file and   `sample_id` from the Phenotype file:
 
-3)  Covariate matrix
+### Covariate matrix
 
 A tab separated text file
   
@@ -43,7 +43,7 @@ A tab separated text file
      The first line contains `covariates`
 
 
-5) Kinship matrix
+### Kinship matrix
 
 A tab separated text file  
 
@@ -52,4 +52,4 @@ A tab separated text file
      The first line contains `sample_id`
 
 
-6)  Output folder location
+### Output folder location
