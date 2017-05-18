@@ -7,23 +7,25 @@ Text, one file for each job chromosome??
      parameters
 
 
-#### Feature metadata file 
+#### Feature annotation file 
 
-Text, one file for each chromosome
+Tab separated text file containing the feature metadata for the `feature_ids` processed in the pipeline
 
 Name: Feature_metadata_\<chr\>.h5
 
-    feature_id 
-    gene_id 
-    gene_name 
-    strand 
-    chromosome 
-    start 
-    end
+
+     feature_id
+     chromosome
+     feature_start
+     feature_end
+     [ensembl_gene_id]
+     [feature_strand]
+     [gene_name]
+     [superior_feature_id]
 
 #### SNP metadata file 
 
-Text, one file for each chromosome
+Tab separated text file containing the SNP metadata for the `snp_id` processed in the pipeline
 
 Name: SNP_metadata_\<chr\>.h5
 
@@ -32,8 +34,6 @@ Name: SNP_metadata_\<chr\>.h5
     position
     assessed_allele
 
-only for he ones 
-
 
 ####  Results file
 
@@ -41,12 +41,9 @@ HDF5, one file for each chromosome
 
 Name: Qtl_results_<chr>(_Perm\<PermRound\>).h5
 
-    +--feature_id
-datase
-    | +--snp_id [S, (Nsnp,)]
-    | +--number_samples [int, (Nsnp,)]
-    | +--beta [float, (Nsnp,)]
-    | +--p_value [float, (Nsnp,)]
+    | feature_id
+    | + data [#fields, #SNP] {'snp_id', 'number_samples','beta','p_value '}
+ 
 
 
 
