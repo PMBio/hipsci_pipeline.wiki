@@ -10,7 +10,7 @@ Column names:
 
 
      feature_id
-     ensembl_id
+     gene_ensembl_id
      gene_name
      chromosome
      feature_start
