@@ -19,19 +19,18 @@ Column names:
 
 
 ### Phenotype file
-   
-text file / matrix/ tab
- row  names are feature_id
-    column name = sample name
-    line name = feature_id/
-examle
+A tab separated text file   
+
+The first column contains `feature_id`
+The first line contains `sample_id`
+ 
+Example to be provided
 
 
-2) Genotypes:
+### Genotypes:
 *  Plink files
-
-         description of the plink input?
-2) 2. 0 link file Genotypes:
+ 
+####  link file containing ¯sample_id¯  :
 
 3)  Covariate matrix
     tab txt 
