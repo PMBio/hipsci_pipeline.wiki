@@ -30,10 +30,10 @@ Example to be provided
 ### Genotypes:
 *  Plink files
  
-####  link file containing ¯sample_id¯  :
+####  link file containing `sample_id` from the Genotype file and   `sample_id` from the Phenotype file:
 
 3)  Covariate matrix
-    tab txt 
+A tab separated text file  
     sampels rows 
     covariate columns
 
