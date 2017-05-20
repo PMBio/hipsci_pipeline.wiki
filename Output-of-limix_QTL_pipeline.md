@@ -11,7 +11,7 @@ Text, one file for each job chromosome??
 
 Tab separated text file containing the feature metadata for the `feature_ids` processed in the pipeline
 
-Name: Feature_metadata_\<chr\>.h5
+Name: feature_metadata_\<chr\>.h5
 
 
      feature_id
@@ -27,7 +27,7 @@ Name: Feature_metadata_\<chr\>.h5
 
 Tab separated text file containing the SNP metadata for the `snp_id` processed in the pipeline
 
-Name: SNP_metadata_\<chr\>.h5
+Name: snp_metadata_\<chr\>.h5
 
     snp_id 
     chromosome 
@@ -39,7 +39,7 @@ Name: SNP_metadata_\<chr\>.h5
 
 HDF5, one file for each chromosome
 
-Name: Qtl_results_<chr>(_Perm\<PermRound\>).h5
+Name: qtl_results_<chr>(_Perm\<PermRound\>).h5
 
     | feature_id
     | + data [#fields, #SNP] {'snp_id', 'number_samples','beta','p_value '}
