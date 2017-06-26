@@ -12,8 +12,8 @@ Column names:
      chromosome
      start
      end
-     [ensembl_gene_id]
-     [strand]
+     ensembl_gene_id
+     strand
      [gene_name]
      [superior_feature_id]
 
