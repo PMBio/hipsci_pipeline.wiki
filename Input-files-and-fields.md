@@ -51,5 +51,11 @@ A tab separated text file
      The first column contains `sample_id`
      The first line contains `sample_id`
 
+### Sample mapping file
+A tab separated text file
+
+Column names:
+     genotype_individual_id
+     phenotype_sample_id
 
 ### Output folder location
