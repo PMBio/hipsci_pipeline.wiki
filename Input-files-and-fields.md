@@ -12,11 +12,13 @@ Column names:
      chromosome
      start
      end
-     ensembl_gene_id
-     strand
+     ensembl_gene_id*
+     strand*
      [gene_name]
      [superior_feature_id]
 
+*optional for plotting
+[] not currently used but taken along.
 
 ### Phenotype file
 A tab separated text file  
