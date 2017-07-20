@@ -20,7 +20,11 @@ Column names:
 *optional for plotting
 
 [] not currently used but taken along.
-         sasasasa
+
+         s 
+      `gfddgdfdgdf`
+        asasasa
+
 ### Phenotype file
 A tab separated text file  
  
