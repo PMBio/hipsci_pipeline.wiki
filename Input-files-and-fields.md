@@ -13,7 +13,7 @@ Column names:
      start
      end
      ensembl_gene_id*
-     strand*
+     feature_strand*
      [gene_name]
      [superior_feature_id]
 
@@ -21,9 +21,9 @@ Column names:
 
 [] not currently used but taken along.
 
-         s 
-      `gfddgdfdgdf`
-        asasasa
+    Example:
+    feature_id	chromosome	start	end	ensembl_gene_id	gene_name	feature_strand
+    H3BR00	16	28477974	28503333	ENSG00000261832	CLN3	-
 
 ### Phenotype file
 A tab separated text file  
@@ -32,8 +32,9 @@ A tab separated text file
      The first column contains `feature_id`
      The first line contains `sample_id`
  
-Example to be provided
-
+      Example:
+      feature_id sample1 sample2 sample3 sample4 sample5
+      H3BR00     83.8	   2198.4  2035.8  2678.2   5266.1
 
 ### Genotype file:
 *  Plink files
@@ -49,6 +50,14 @@ A tab separated text file
      The first column contains `sample_id`
      The first line contains `covariates`
 
+      Example:
+      sample_id covariate1 covariate2 covariate3
+      sample1   1	   218     0 
+      sample2   1	   -32.4     1
+      sample3   1	   0.4     1
+      sample4   1	   28.4     0
+
+
 
 ### Kinship matrix file
 
@@ -58,11 +67,25 @@ A tab separated text file
      The first column contains `sample_id`
      The first line contains `sample_id`
 
+      Example:
+      sample_id sample1 sample2 sample3 sample4
+      sample1   1	0.2     0.002   -0.3 
+      sample2   0.2	1.08    0.55    0.1
+      sample3   0.002	0.55    1       0
+      sample4   -0.3	0.1     0       1
+
 ### Sample mapping file
 A tab separated text file
 
 Column names:
      genotype_individual_id
      phenotype_sample_id
+
+      Example:
+
+      name_genotype_sample1 namepehnotype_sample1
+      name_genotype_sample2 namepehnotype_sample2.replica1
+      name_genotype_sample2 namepehnotype_sample2.replica2
+      name_genotype_sample3 namepehnotype_sample3
 
 ### Output folder location
