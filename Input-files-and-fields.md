@@ -18,9 +18,9 @@ Column names:
      [superior_feature_id]
 
 *optional for plotting
-     sasasasa
-[] not currently used but taken along.
 
+[] not currently used but taken along.
+         sasasasa
 ### Phenotype file
 A tab separated text file  
  
