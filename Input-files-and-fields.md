@@ -77,8 +77,13 @@ A tab separated text file
       sample3   0.002	0.55    1       0
       sample4   -0.3	0.1     0       1
 
-Using Plink this can be easily calculated. The command:
-`plink --make-rel square --bfile {genotype data}`
+Using Plink this can be easily calculated. 
+
+The command:`plink --make-rel square --bfile {genotype data}`
+
+After running this command, the output *.rel and *.rel.id can be made into the kinship matrix.
+
+NB. To get accurate relationship matrices it is recommended to filter out lower frequency variants.
 
 ### Sample mapping file
 A tab separated text file
