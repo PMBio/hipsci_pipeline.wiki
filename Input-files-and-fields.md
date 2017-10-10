@@ -37,7 +37,10 @@ A tab separated text file
       H3BR00     83.8	   2198.4  2035.8  2678.2   5266.1
 
 ### Genotype file:
-*  Plink files
+*  Binary Plink files.
+
+Using [Genotype-Harmonizer](https://github.com/molgenis/systemsgenetics/wiki/Genotype-Harmonizer) a large number of genotyping formats can be converted into binary Plink, the output option is: -O PLINK_BED. See for more information the Genotype-Harmonizer documentation.
+
  
 ####  link file 
 Containing `sample_id` from the Genotype file and   `sample_id` from the Phenotype file:
