@@ -77,6 +77,9 @@ A tab separated text file
       sample3   0.002	0.55    1       0
       sample4   -0.3	0.1     0       1
 
+Using Plink this can be easily calculated. The command:
+`plink --make-rel square --bfile {genotype data}`
+
 ### Sample mapping file
 A tab separated text file
 
