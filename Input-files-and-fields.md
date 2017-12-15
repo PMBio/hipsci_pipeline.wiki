@@ -99,4 +99,18 @@ Column names:
       name_genotype_sample2 namepehnotype_sample2.replica2
       name_genotype_sample3 namepehnotype_sample3
 
+### SNP / variante filter file
+To filter down to specific set of variants you can use the 'variant_filter' option while running your analysis.
+The file that you should give in should have a header with the name: 'snp_id' and one variant / snp per row.
+
+### Feature filter file
+To filter down to specific set of features you can use the 'feature_filter' option while running your analysis.
+The file that you should give in should have a header with the name: 'feature' and one feature id per row.
+
+### Combined feature variant filter
+To filter down to specific combinations of SNPs and features you can use the 'feature_variant_filter' option while running your analysis. The file that you should give in should be a tab separated that starts with 'snp_id	feature' and on the subsequent lines all the snp id (column one) and relevant feature ids (column two) to be tested together should speechified.
+
+### Feature specific covariates
+To regress out SNP effect to increase power for trans or look to for secondary eQTLs one can give in a file specifying which SNPs to correct for for a specific feature. To do so one must use the 'feature_variant_covariate' flag. The file layout is the same as for the Combined feature variant filter. The file that you should give in should be a tab separated that starts with 'snp_id	feature' and on the subsequent lines all the snp id (column one) and relevant feature ids (column two) to be tested together should speechified.
+
 ### Output folder location
