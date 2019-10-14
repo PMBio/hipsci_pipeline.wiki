@@ -77,13 +77,23 @@ A tab separated text file
       sample3   0.002	0.55    1       0
       sample4   -0.3	0.1     0       1
 
-Using Plink this can be easily calculated. 
+Using Plink this can be easily calculated. Follow the steps below:
 
-The command:`plink --make-rel square --bfile {genotype data}`
+Start ideally with none imputed genotypes. (If not available do a stringent QC filter on call rate: "--inputProb 0.6" "-cr 1.0" Using genotype harmonizer to get the most HQ variants.) (NB. I took these steps from Plink but can be also done using for instance genotype harmonizer.)
 
-After running this command, the output *.rel and *.rel.id can be made into the kinship matrix.
+Remove SNPs with a low MAF frequency.
+`plink --bfile {input} --maf 0.05 --make-bed --out {output}`
 
-NB. To get accurate relationship matrices it is recommended to filter out lower frequency variants.
+Delete SNPs which are not in Hardy-Weinberg equilibrium (HWE).
+`plink --bfile {input} --hwe 1e-6 --hwe-all --make-bed --out {output}`
+
+Prune variants (250 variants, window shift 50, indep at R2 0.2)
+`plink --bfile {input} --indep-pairwise 250 50 0.2 --out {output}`
+
+Make IBD matrix:
+`plink --make-rel square --bfile {input}`
+
+After running this command, the output *.rel and *.rel.id can be made into the kinship matrix. (The kinship needs to have the rel.id as row and column information.)
 
 ### Sample mapping file
 A tab separated text file
