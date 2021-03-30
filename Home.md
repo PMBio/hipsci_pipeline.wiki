@@ -1,2 +1,1 @@
-# Here is the wiki of hipsci_pipeline
-
+Please refer to: https://github.com/single-cell-genetics/limix_qtl/wiki
